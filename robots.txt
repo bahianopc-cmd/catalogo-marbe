@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bahianopc-cmd.github.io/catalogo-marbe/sitemap.xml
